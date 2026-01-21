@@ -1,0 +1,20 @@
+{
+  "apps": [
+    {
+      "name": "express-server",
+      "script": "./server/index.js",
+      "instances": 1,
+      "exec_mode": "cluster",
+      "env": {
+        "NODE_ENV": "production",
+        "PORT": 3001
+      },
+      "error_file": "./logs/server-error.log",
+      "out_file": "./logs/server-out.log",
+      "log_date_format": "YYYY-MM-DD HH:mm:ss Z",
+      "watch": false,
+      "ignore_watch": ["node_modules", "logs"],
+      "max_memory_restart": "500M"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "react-client-server",
+  "version": "1.0.0",
+  "description": "Projeto de exemplo para deploy com PM2 e IIS",
+  "scripts": {
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "build:client": "cd client && npm run build",
+    "pm2:start": "pm2 start ecosystem.config.json",
+    "pm2:stop": "pm2 stop express-server",
+    "pm2:restart": "pm2 restart express-server",
+    "pm2:logs": "pm2 logs",
+    "pm2:status": "pm2 status"
+  },
+  "keywords": ["react", "express", "pm2", "iis", "deployment"],
+  "author": "",
+  "license": "ISC"
+}
